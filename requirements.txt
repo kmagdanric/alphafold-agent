@@ -1,0 +1,27 @@
+# AlphaFold Educational Curriculum - Dependencies
+# Compatible with Google Colab and local environments
+
+# Core scientific computing
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Bioinformatics
+biopython>=1.80
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+py3Dmol>=2.0.0
+
+# Structure analysis
+mdtraj>=1.9.7
+
+# API calls and web requests
+requests>=2.25.0
+
+# Jupyter notebook support
+jupyter>=1.0.0
+ipywidgets>=7.6.0
+
+# Progress bars (for batch processing)
+tqdm>=4.62.0
